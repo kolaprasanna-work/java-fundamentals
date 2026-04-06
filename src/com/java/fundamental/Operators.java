@@ -19,10 +19,10 @@ int result = 10 + (20 - 30) * 40 / 50 % 60;
         int phoneNumber1 = 456789;
         long sum = phoneNumber + phoneNumber1;
         System.out.println("Phone Number; " + phoneNumber +  ", + Phone NUmber1: " + phoneNumber1);
-        // increment and decrement
-        int num1 = 10;
-        int num2 = 20;
-        int result1 = --no1 + ++no1 - no
+//        // increment and decrement
+//        int num1 = 10;
+//        int num2 = 20;
+//        int result1 = --no1 + ++no1 - no
 
     }
 }
